@@ -1,0 +1,13 @@
+## 일자별 데일리 스크럼 링크
+### 1주차 
+- [11월 6일][191106]
+- [11월 7일][191107]
+
+
+
+### 2주차
+- 추후 업데이트 예정
+
+
+[191106]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
+[191107]: https://www.notion.so/underdogg/191107-Daily-Scrum-2ce174be0be24f9988068ea0efb4745b
