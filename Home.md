@@ -1,4 +1,5 @@
 ![title](https://ifh.cc/g/kzsOF.png)
 
-# Welcome to the Underdoggs wiki!
+## Who are we?
 
+## What are we making?
