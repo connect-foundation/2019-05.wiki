@@ -8,6 +8,6 @@
   - [Development Setting]()
   - [Git Rule]()
 - [Daily Scrum]()
-  - [Week1]()
+  - [Week1](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#1%EC%A3%BC%EC%B0%A8)
   - [Week2]()
 - [Backlog]()
