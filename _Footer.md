@@ -1,6 +1,5 @@
-boostcamp 2019
 
-<img src="https://image.flaticon.com/icons/svg/25/25231.svg" width="20px">
+## <img src="https://image.flaticon.com/icons/svg/25/25231.svg" width="20px"> contributors
 
 [김동균][kdk_github]    [김웅기][kwk_github]     [김종윤][kjy_github]   [노승남][nsn_github]
 
