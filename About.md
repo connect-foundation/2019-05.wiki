@@ -1,4 +1,4 @@
-# About the team
-the underdoggs
-# About the project
-quickkick
+# The team
+[the underdoggs]()
+# The project
+[Quickkick]()
