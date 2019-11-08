@@ -7,3 +7,6 @@
 [kwk_github]: https://github.com/polarb-raf
 [kjy_github]: https://github.com/jongnan
 [nsn_github]: https://github.com/samrho
+
+
+© 2019 BoostCamp UNDERDOGGS, all rights reserved.
