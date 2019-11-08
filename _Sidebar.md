@@ -4,7 +4,7 @@
   - [Our team]()
   - [Our project]()
 - [Team Rule]()
-  - [Constitution]()
+  - [Constitution](https://github.com/connect-foundation/2019-05/wiki/Constitution)
   - [Development Setting]()
   - [Git Rule]()
 - [Daily Scrum]()
