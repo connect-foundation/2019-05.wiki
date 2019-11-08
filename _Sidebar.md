@@ -1,6 +1,6 @@
 ![title](https://ifh.cc/g/kzsOF.png)
 - [Home]()
-- [About]()
+- [About](https://github.com/connect-foundation/2019-05/wiki/About)
   - [Our team](https://github.com/connect-foundation/2019-05/wiki/team)
   - [Our project](https://github.com/connect-foundation/2019-05/wiki/project)
   - [Project backlog][backlog]
