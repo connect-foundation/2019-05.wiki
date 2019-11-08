@@ -1,5 +1,5 @@
 ![title](https://ifh.cc/g/kzsOF.png)
-- [Home]()
+
 - [About]()
   - [Our team]()
   - [Our project]()
