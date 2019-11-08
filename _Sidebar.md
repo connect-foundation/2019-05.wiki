@@ -6,8 +6,8 @@
   - [Project backlog][backlog]
 - [Team Rule]()
   - [Constitution](https://github.com/connect-foundation/2019-05/wiki/Constitution)
-  - [Development Setting]()
-  - [Git Rule]()
+  - [Development Setting](https://github.com/connect-foundation/2019-05/wiki/devsetting)
+  - [Git Rule](https://github.com/connect-foundation/2019-05/wiki/gitrule)
 - [Daily Scrum](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum)
   - [Week1](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#1%EC%A3%BC%EC%B0%A8)
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#2%EC%A3%BC%EC%B0%A8)
