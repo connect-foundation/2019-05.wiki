@@ -1,4 +1,4 @@
 # The team
-[the underdoggs]()
+[the Underdoggs]()
 # The project
-[Quickkick]()
+[QuickKick]()
