@@ -22,5 +22,6 @@
      * With some
      * Sub bullets
 </details>
+
 [backlog]: https://docs.google.com/spreadsheets/d/1oTqYFmKObnuJJ6GAcYDgqbsTVc2CZPGjJ6dQ43II1gk/edit#gid=1386834576
 [sprint]: https://github.com/connect-foundation/2019-05/wiki/Sprint-Plan-Meeting
