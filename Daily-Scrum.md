@@ -1,21 +1,27 @@
 ## 일자별 데일리 스크럼 링크
-### 1주차 
 
-|일자|Scrum|Homework|
-|---|---|---|
-|11월 5일|🌲[rest]()|[🎯Link][191106_homework]|
-|11월 6일|[💥Link][191106_scrum]|[🎯Link][191106_homework]|
-|11월 7일|[💥Link][191107_scrum]|[🎯Link][191107_homework]|
-|11월 8일|[💥Link][191108_scrum]|[🎯Link][191108_homework]|
+<details>
+  <summary>1주차</summary>
 
-### 2주차
-|일자|Scrum|Homework|
-|---|---|---|
-|11월 11일|🌲[rest]()|[🎯Link][191111_homework]|
-|11월 12일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|
-|11월 13일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|| 
-|11월 14일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]||
-|11월 15일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]||
+  |일자|Scrum|Homework|
+  |---|---|---|
+  |11월 5일|🌲[rest]()|[🎯Link][191106_homework]|
+  |11월 6일|[💥Link][191106_scrum]|[🎯Link][191106_homework]|
+  |11월 7일|[💥Link][191107_scrum]|[🎯Link][191107_homework]|
+  |11월 8일|[💥Link][191108_scrum]|[🎯Link][191108_homework]|
+</details>
+
+<details>
+  <summary>2주차</summary>
+
+  |일자|Scrum|Homework|
+  |---|---|---|
+  |11월 11일|🌲[rest]()|[🎯Link][191111_homework]|
+  |11월 12일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|
+  |11월 13일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|| 
+  |11월 14일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]||
+  |11월 15일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]||
+</details>
 
 [191105_homework]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
 [191106_scrum]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
