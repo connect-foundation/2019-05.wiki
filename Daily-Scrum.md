@@ -4,7 +4,7 @@
   <summary>1주차</summary>
 
   |일자|Scrum|Homework|
-  |---|---|---|
+  |:---:|:---:|:---:|
   |11월 5일|🌲[rest]()|[🎯Link][191106_homework]|
   |11월 6일|[💥Link][191106_scrum]|[🎯Link][191106_homework]|
   |11월 7일|[💥Link][191107_scrum]|[🎯Link][191107_homework]|
@@ -15,7 +15,7 @@
   <summary>2주차</summary>
 
   |일자|Scrum|Homework|
-  |---|---|---|
+  |:---:|:---:|:---:|
   |11월 11일|🌲[rest]()|[🎯Link][191111_homework]|
   |11월 12일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|
   |11월 13일|[💥TBM][191106_scrum]|[🎯TBM][191106_scrum]|| 
