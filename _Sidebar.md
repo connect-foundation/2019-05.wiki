@@ -13,6 +13,14 @@
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#2%EC%A3%BC%EC%B0%A8)
 - [Sprint Plan Meetings][sprint]
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/sprint_week2)
-
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
 [backlog]: https://docs.google.com/spreadsheets/d/1oTqYFmKObnuJJ6GAcYDgqbsTVc2CZPGjJ6dQ43II1gk/edit#gid=1386834576
 [sprint]: https://github.com/connect-foundation/2019-05/wiki/Sprint-Plan-Meeting
