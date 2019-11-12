@@ -19,7 +19,7 @@
   |11월 11일|🌲[rest]()|[🎯Link][191111_homework]|
   |11월 12일|[💥Link][191112_scrum]|[🎯Link][191106_scrum]|
   |11월 13일|[☕️TBM][191106_scrum]|[☕️TBM][191106_scrum]|| 
-  |11월 14일|[☕️TBM][191106_scrum]|☕️TBM][191106_scrum]||
+  |11월 14일|[☕️TBM][191106_scrum]|[☕️TBM][191106_scrum]||
   |11월 15일|[☕️TBM][191106_scrum]|[☕️TBM][191106_scrum]||
 </details>
 
