@@ -5,7 +5,7 @@
 
   |일자|Scrum|Memoirs|
   |:---:|:---:|:---:|
-  |11월 5일|🌲[rest]()|[🎯Link][] 191105_memoirs |
+  |11월 5일|🌲[rest]()|[🎯Link][191105_memoirs] |
   |11월 6일|[💥Link][191106_scrum]|[🎯Link][191106_memoirs]|
   |11월 7일|[💥Link][191107_scrum]|[🎯Link][191107_memoirs]|
   |11월 8일|[💥Link][191108_scrum]|[🎯Link][191108_memoirs]|
@@ -14,7 +14,7 @@
 <details>
   <summary>2주차</summary>
 
-  |일자|Scrum|Homework|
+  |일자|Scrum|Memoirs|
   |:---:|:---:|:---:|
   |11월 11일|🌲[rest]()|[🎯Link][191111_memoirs]|
   |11월 12일|[💥Link][191112_scrum]|[🎯Link][191112_memoirs]|
