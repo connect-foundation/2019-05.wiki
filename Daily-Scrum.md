@@ -19,7 +19,7 @@
   |11월 11일|🌲[rest]()|[🎯Link][191111_homework]|
   |11월 12일|[💥Link][191112_scrum]|[🎯Link][191112_homework]|
   |11월 13일|[💥Link][191113_scrum]|[🎯Link][191113_homework]|| 
-  |11월 14일|[☕️TBM][191106_scrum]|[☕️TBM][191106_scrum]||
+  |11월 14일|[💥Link][191114_scrum]|[💥Link][191106_scrum]||
   |11월 15일|[☕️TBM][191106_scrum]|[☕️TBM][191106_scrum]||
 </details>
 
@@ -35,3 +35,4 @@
 [191112_homework]: https://www.notion.so/underdogg/191112-homework-5ebc75d6f810411e9210f635a2133c8d
 [191113_scrum]: https://www.notion.so/underdogg/191113-Daily-Scrum-159bab395f9e43b6953d33f80ef66bf0
 [191113_homework]: https://www.notion.so/underdogg/191113-homework-b0cffcf0ab074da4abaa17a514a8abfc
+[191114_scrum]: https://www.notion.so/underdogg/191114-Daily-Scrum-d84cc3dfd3ce4b7d9742a2dd976a30ff
