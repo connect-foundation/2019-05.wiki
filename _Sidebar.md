@@ -9,8 +9,8 @@
   - [Development Setting](https://github.com/connect-foundation/2019-05/wiki/development-setting)
   - [Git Rule](https://github.com/connect-foundation/2019-05/wiki/git-rule)
 - [🔥Daily Scrum & Memoirs](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
-  - [Week1](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#1%EC%A3%BC%EC%B0%A8)
-  - [Week2](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum#2%EC%A3%BC%EC%B0%A8)
+  - [Week1](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
+  - [Week2](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
 - [💥Sprint Plan Meetings][sprint]
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/sprint_week2)
   
