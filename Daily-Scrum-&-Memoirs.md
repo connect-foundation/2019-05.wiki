@@ -1,0 +1,38 @@
+## 일자별 데일리 스크럼 링크
+
+<details>
+  <summary>1주차</summary>
+
+  |일자|Scrum|Memoirs|
+  |:---:|:---:|:---:|
+  |11월 5일|🌲[rest]()|[🎯Link][] 191105_memoirs |
+  |11월 6일|[💥Link][191106_scrum]|[🎯Link][191106_memoirs]|
+  |11월 7일|[💥Link][191107_scrum]|[🎯Link][191107_memoirs]|
+  |11월 8일|[💥Link][191108_scrum]|[🎯Link][191108_memoirs]|
+</details>
+
+<details>
+  <summary>2주차</summary>
+
+  |일자|Scrum|Homework|
+  |:---:|:---:|:---:|
+  |11월 11일|🌲[rest]()|[🎯Link][191111_memoirs]|
+  |11월 12일|[💥Link][191112_scrum]|[🎯Link][191112_memoirs]|
+  |11월 13일|[💥Link][191113_scrum]|[🎯Link][191113_memoirs]|| 
+  |11월 14일|[💥Link][191114_scrum]|[💥Link][191106_memoirs]||
+  |11월 15일|[☕️TBM][191106_scrum]|[☕️TBM][191106_memoirs]||
+</details>
+
+[191105_memoirs]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
+[191106_scrum]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
+[191106_memoirs]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
+[191107_scrum]: https://www.notion.so/underdogg/191107-Daily-Scrum-2ce174be0be24f9988068ea0efb4745b
+[191107_memoirs]: https://www.notion.so/underdogg/191107-homework-02eb2b7fcaa34a78b47c1cc5a41c8bbf
+[191108_scrum]: https://www.notion.so/underdogg/191108-Daily-Scrum-ba3b40dd83b942868e84b1b7e4dc0cfb
+[191108_memoirs]: https://www.notion.so/underdogg/191108-homework-fb1dc2506ee54160945289fefec6c41b
+[191111_memoirs]: https://www.notion.so/underdogg/191111-homework-579b453b506d43e8af6d775bd32836d7
+[191112_scrum]: https://www.notion.so/underdogg/191112-Daily-Scrum-f055a0fa4fef4f63a5bd53b5e0525f7b
+[191112_memoirs]: https://www.notion.so/underdogg/191112-homework-5ebc75d6f810411e9210f635a2133c8d
+[191113_scrum]: https://www.notion.so/underdogg/191113-Daily-Scrum-159bab395f9e43b6953d33f80ef66bf0
+[191113_memoirs]: https://www.notion.so/underdogg/191113-homework-b0cffcf0ab074da4abaa17a514a8abfc
+[191114_scrum]: https://www.notion.so/underdogg/191114-Daily-Scrum-d84cc3dfd3ce4b7d9742a2dd976a30ff
