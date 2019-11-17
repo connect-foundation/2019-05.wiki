@@ -11,8 +11,10 @@
 - [🔥Daily Scrum & Memoirs](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
   - [Week1](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
+  - [Week3](https://github.com/connect-foundation/2019-05/wiki/Daily-Scrum-%26-Memoirs)
 - [💥Sprint Plan Meetings][sprint]
   - [Week2](https://github.com/connect-foundation/2019-05/wiki/sprint_week2)
+  - [Week3](https://github.com/connect-foundation/2019-05/wiki/sprint_week2)
   
 [backlog]: https://docs.google.com/spreadsheets/d/1oTqYFmKObnuJJ6GAcYDgqbsTVc2CZPGjJ6dQ43II1gk/edit#gid=1386834576
 [sprint]: https://github.com/connect-foundation/2019-05/wiki/Sprint-Plan-Meeting
