@@ -1,7 +1,7 @@
 
 ## <img src="https://image.flaticon.com/icons/svg/25/25231.svg" width="20px"> contributors
 
-[김동균][kdk_github]    [김웅기][kwk_github]     [김종윤][kjy_github]   [노승남][nsn_github]
+[김동균: @eastgerm][kdk_github]    [김웅기: @polarb-raf][kwk_github]     [김종윤: @jongnan][kjy_github]   [노승남: @samrho][nsn_github]
 
 © 2019 BoostCamp UNDERDOGGS, all rights reserved.
 
