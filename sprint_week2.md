@@ -1,16 +1,41 @@
-## 스프린트 계획 회의 
+## 회의 어젠다
 
-- 이번주 목표
-    
-    - [웅기] graphQL -> apollo -> prisma(ORM)가 가능할것인가
-    - [킹동] Redux
-    - [승남] Sequelize 세팅 -> 덤이 데이타 넣고 테스트
-    - [승남] JSDOC(정적 타이핑 - compile error 가능) 
-        - TypeScript 효과
-        - 해보고 말씀드리겠다. 
-    - [승남] react-testing-library 적용
-    - [킹동] CRA 생성 후 레포에 push (lint 설정까지)
-    - [웅기] infra 세팅 마무리
-        - Docker, Travis, etc.
-    - [웅기] 디자인 가이드
-    - [종윤] 훈련
+### 기술 스택
+- FrontEnd
+    - FE: React
+    - SPA
+    - graphQL + apollo
+- BackEnd
+    - Nginx
+    - Express
+    - DB : MYSQL(Sequelize), Redis(cache??)
+    - 서버
+        - 배포서버 : ncloud
+        - DB서버 : ncloud
+    - Docker
+
+### 이번주 목표
+
+- 기본적인 디자인 정하기(메인 색상...)
+    - [여기][web_design] 참고해서 정하기 
+
+- 개발 환경 셋팅
+    - 프로젝트 구조 확정
+    - express: API server로 사용 
+    - 배포서버 구성
+    - 개발서버 구성
+- DB구조 정하기
+    - 산출물 : ERD
+
+- GIT FLOW 실습
+
+- 3일차 마스터클래스 -> TDD 수강 후 TDD 도입예정.
+- Issue labeling & project
+
+- misc.
+    - (각자) 이력서 만들기
+    - 발표자 정하기
+
+
+
+[web_design]: https://visme.co/blog/website-color-schemes/
