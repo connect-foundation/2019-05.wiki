@@ -29,6 +29,7 @@
   |일자|Scrum|Memoirs|
   |:---:|:---:|:---:|
   |11월 18일|[💥Link][191118_scrum]|[🎯Link][191118_memoirs]|
+  |11월 19일|[💥Link][191118_scrum]|[🎯Link][191118_memoirs]|
 
 </details>
 
