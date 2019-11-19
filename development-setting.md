@@ -9,12 +9,17 @@
     - Prettier
         ```json
         // .prettierrc setting
-        {
-          "trailingComma": "es5",
-          "tabWidth": 4,
-          "semi": true,
-          "singleQuote": true
-        }
+
+      {
+            "trailingComma": "es5",
+            "tabWidth": 2,
+            "semi": true,
+            "singleQuote": true,
+            "jsxSingleQuote": false,
+            "bracketSpacing": false,
+            "arrowParens": "always",
+            "jsxBracketSameLine": false
+      }
         ```
 - Tool version
     - node : LTS 버전(12.13.0)
