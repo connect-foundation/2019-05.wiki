@@ -9,7 +9,7 @@ github-flow의 이해를 돕기 위해 아래 그림을 참조하기 바란다.
 * CI
 * CHORE
 * DOC
-* EDIT
+* DESIGN
 * FEATURE
 * FIX
 * IMPROVE
