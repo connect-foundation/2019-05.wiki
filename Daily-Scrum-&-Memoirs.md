@@ -68,12 +68,13 @@
 [191115_memoirs]: https://www.notion.so/underdogg/191115-memoir-63adad8bb6114d95a03911c470e9d858
 [191118_scrum]: https://www.notion.so/underdogg/191118-Daily-Scrum-021b213330924b9fa5213196c8f07aeb
 [191118_memoirs]: https://www.notion.so/underdogg/191118-memoir-1e381f84e74f4461b389d73a902115c7
-[191119_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191119%5D-scrum
+[191119_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191119%5D-Daily-Scrum
 [191119_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191119%5D-memoir
-[191120_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191120%5D-scrum
+[191120_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191120%5D-Daily-Scrum
 [191120_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191120%5D-memoir
 [191121_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191121%5D-Daily-Scrum
 [191121_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191121%5D-memoir
 [191122_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191122%5D-Daily-Scrum
 [191122_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191122%5D-memoir
 [191125_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191125%5D-memoir
+[191126_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191126%5D-Daily-Scrum
