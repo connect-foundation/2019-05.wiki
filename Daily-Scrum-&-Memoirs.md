@@ -43,7 +43,7 @@
   |:---:|:---:|:---:|
   |11월 25일|🌲[rest]()|[🎯Link][191125_memoirs]|
   |11월 26일|[💥Link][191126_scrum]|[🎯Link][191126_memoirs]|
-  |11월 27일|[👋🏽TBM]()|[👋🏽TBM]()|
+  |11월 27일|[💥Link][191127_scrum]|[🎯Link][191127_memoirs]|
   |11월 28일|[👋🏽TBM]()|[👋🏽TBM]()|
   |11월 29일|[👋🏽TBM]()|[👋🏽TBM]()|
 
@@ -79,3 +79,5 @@
 [191125_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191125%5D-memoir
 [191126_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191126%5D-Daily-Scrum
 [191126_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191126%5D-memoir
+[191127_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191127%5D-Daily-Scrum
+[191127_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191127%5D-memoir
