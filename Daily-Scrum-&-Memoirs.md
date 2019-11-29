@@ -49,6 +49,19 @@
 
 </details>
 
+<details>
+  <summary>5주차</summary>
+
+  |일자|Scrum|Memoirs|
+  |:---:|:---:|:---:|
+  |12월 2일|🌲[rest]()|🌲[rest]()|
+  |12월 3일|🌲[rest]()|🌲[rest]()|
+  |12월 4일|🌲[rest]()|🌲[rest]()|
+  |12월 5일|🌲[rest]()|🌲[rest]()|
+  |12월 6일|🌲[rest]()|🌲[rest]()|
+
+</details>
+
 
 [191105_memoirs]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
 [191106_scrum]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
