@@ -21,6 +21,6 @@
   - [Week5](https://github.com/connect-foundation/2019-05/wiki/sprint_week5)
 - [🧞‍♂️Demo Scenario]()
   - [Week5](https://github.com/connect-foundation/2019-05/wiki/5%EC%A3%BC%EC%B0%A8--%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+
 [backlog]: https://docs.google.com/spreadsheets/d/1oTqYFmKObnuJJ6GAcYDgqbsTVc2CZPGjJ6dQ43II1gk/edit#gid=1386834576
 [sprint]: https://github.com/connect-foundation/2019-05/wiki/Sprint-Plan-Meeting
-[]
