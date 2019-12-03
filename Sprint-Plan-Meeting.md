@@ -3,9 +3,9 @@
 |주차|스프린트|
 |:---:|:---:|
 |2|[🏃🏻‍♂️Link][sprint_2nd_week]|
-|3|[🏃‍♀️TBM][sprint_3rd_week]|
-|4|[🏃🏻‍♂️TBM][sprint_4th_week]|
-|5|[🏃🏻‍♀️TBM][sprint_5th_week]|
+|3|[🏃‍♀️Link][sprint_3rd_week]|
+|4|[🏃🏻‍♂️Link][sprint_4th_week]|
+|5|[🏃🏻‍♀️Link][sprint_5th_week]|
 |6|[🏃🏾‍♂️TBM][sprint_2nd_week]|
 |7|[🏃🏼‍♂️TBM][sprint_2nd_week]|
 
