@@ -57,7 +57,7 @@
   |12월 2일|🌲[rest]()|[🎯Link][191202_memoirs]|
   |12월 3일|[💥Link][191203_scrum]|[🎯Link][191203_memoirs]|
   |12월 4일|[💥Link][191204_scrum]|[🎯Link][191204_memoirs]|
-  |12월 5일|🌲[rest]()|🌲[rest]()|
+  |12월 5일|[💥Link][191205_scrum]|🌲[rest]()|
   |12월 6일|🌲[rest]()|🌲[rest]()|
 
 </details>
