@@ -24,7 +24,9 @@
     - js로 폼 정보 전송하여 이미지 업로드 기능
     - 이미지 업로드 완료 return값으로 graphQL 날리기
     - 팀 정보 화면 구성
+    - form input xss방지 (sanitize-html)
 - **종윤**
     - 지도 api 불러올때 에러시 처리
 - **승남**
     - 원하는 모양, 기능을 가진 side navigation 만들기 
+
