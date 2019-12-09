@@ -62,6 +62,20 @@
 
 </details>
 
+<details>
+  <summary>6주차</summary>
+
+  |일자|Scrum|Memoirs|
+  |:---:|:---:|:---:|
+  |12월 9일|[💥Link][191209_scrum]|🌲[TBM]()|
+  |12월 10일|🌲[TBM]()|🌲[TBM]()|
+  |12월 11일|🌲[TBM]()|🌲[TBM]()|
+  |12월 12일|🌲[TBM]()|🌲[TBM]()|
+  |12월 13일|🌲[TBM]()|🌲[TBM]()|
+
+
+</details>
+
 [191105_memoirs]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
 [191106_scrum]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
 [191106_memoirs]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
@@ -105,3 +119,4 @@
 [191205_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191205%5D-memoir
 [191206_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191206%5D-Daily-Scrum
 [191206_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191206%5D-memoir
+[191209_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191209%5D-Daily-Scrum
