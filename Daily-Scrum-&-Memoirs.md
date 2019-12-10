@@ -68,7 +68,7 @@
   |일자|Scrum|Memoirs|
   |:---:|:---:|:---:|
   |12월 9일|[💥Link][191209_scrum]|[🎯Link][191209_memoirs]|
-  |12월 10일|🌲[TBM]()|🌲[TBM]()|
+  |12월 10일|[💥Link][191210_scrum]|🌲[TBM]()|
   |12월 11일|🌲[TBM]()|🌲[TBM]()|
   |12월 12일|🌲[TBM]()|🌲[TBM]()|
   |12월 13일|🌲[TBM]()|🌲[TBM]()|
@@ -121,3 +121,4 @@
 [191206_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191206%5D-memoir
 [191209_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191209%5D-Daily-Scrum
 [191209_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191209%5D-memoir
+[191210_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191210%5D-Daily-Scrum
