@@ -124,3 +124,4 @@
 [191210_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191210%5D-Daily-Scrum
 [191210_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191210%5D-memoir
 [191211_scrum]: https://github.com/connect-foundation/2019-05/wiki/%5B191211%5D-Daily-Scrum
+[191211_memoirs]: https://github.com/connect-foundation/2019-05/wiki/%5B191211%5D-memoir
