@@ -70,7 +70,7 @@
   |12월 9일|[💥Link][191209_scrum]|[🎯Link][191209_memoirs]|
   |12월 10일|[💥Link][191210_scrum]|[🎯Link][191210_memoirs]|
   |12월 11일|[💥Link][191211_scrum]|[🎯Link][191211_memoirs]|
-  |12월 12일|🌲[TBM]()|🌲[TBM]()|
+  |12월 12일|[💥Link][191212_scrum]|[🎯Link][191212_memoirs]|
   |12월 13일|🌲[TBM]()|🌲[TBM]()|
 
 
