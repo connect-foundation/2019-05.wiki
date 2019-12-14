@@ -76,6 +76,20 @@
 
 </details>
 
+<details>
+  <summary>7주차</summary>
+
+  |일자|Scrum|Memoir|
+  |:---:|:---:|:---:|
+  |12월 16일|🌲[TBM]()|🌲[TBM]()|
+  |12월 17일|🌲[TBM]()|🌲[TBM]()|
+  |12월 18일|🌲[TBM]()|🌲[TBM]()|
+  |12월 19일|🌲[TBM]()|🌲[TBM]()|
+  |12월 20일|🌲[TBM]()|🌲[TBM]()|
+
+
+</details>
+
 [191105_memoir]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
 [191106_scrum]: https://www.notion.so/underdogg/191106-Daily-Scrum-3cb6280cfea4454faac9cd21b6b774c4
 [191106_memoir]: https://www.notion.so/underdogg/191106-homework-f36420e2915e4c2eb11a632ff114de81
